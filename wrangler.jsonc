@@ -7,13 +7,13 @@
     {
       "binding": "DB",
       "database_name": "koreader-sync-db",
-      // 執行 `wrangler d1 create koreader-sync-db` 後，將下方 placeholder 替換成回傳的 database_id
+      // Run `wrangler d1 create koreader-sync-db` and replace this placeholder with your real database_id
       "database_id": "00000000-0000-0000-0000-000000000000",
       "migrations_dir": "migrations"
     }
   ],
   "vars": {
-    // 只有值為 "true" 或 "1" 時開放註冊；建議建立個人帳號後改為 "false" 並重新部署
+    // Only "true" or "1" allows new user registration; set to "false" and redeploy after creating your accounts
     "ENABLE_USER_REGISTRATION": "true"
   }
 }

@@ -1,4 +1,4 @@
-# 本地 `wrangler dev` 開發用環境變數範本
-# 複製為 `.dev.vars` 後依需求調整（`.dev.vars` 已加入 `.gitignore`，不會被 commit）
-# 僅在值為 "true" 或 "1" 時開放 POST /users/create 註冊
+# Local environment variables template for `wrangler dev`
+# Copy to `.dev.vars` and adjust as needed (`.dev.vars` is gitignored)
+# Only "true" or "1" enables POST /users/create registration
 ENABLE_USER_REGISTRATION=true

@@ -1,6 +1,8 @@
 {
   "name": "koreader-sync-cf",
   "version": "1.0.0",
+  "description": "KOReader Progress Sync v1 server ported to Cloudflare Workers and Cloudflare D1",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {
