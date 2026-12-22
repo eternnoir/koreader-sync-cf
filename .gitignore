@@ -1,6 +1,8 @@
 node_modules/
 .wrangler/
 .dev.vars
+wrangler.deploy.jsonc
+wrangler.local.jsonc
 dist/
 .DS_Store
 *.log
